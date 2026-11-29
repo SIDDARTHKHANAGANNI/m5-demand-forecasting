@@ -56,4 +56,6 @@ Full `.pbix` in `powerbi/`.
 ## Reproduce
 1. Download M5 CSVs from Kaggle into `data/`.
 2. `pip install -r requirements.txt`
-3. Run notebooks 01 to 06 in order.
+3. Run notebooks 01 to 02 (data prep, EDA).
+4. `python run_backtest.py` reproduces LightGBM, moving average and blend metrics.
+5. Notebook 05 for Prophet (slow), 06 for error analysis and Power BI export.
