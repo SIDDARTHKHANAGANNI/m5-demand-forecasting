@@ -28,6 +28,7 @@ Forecast daily item-level demand 28 days ahead. Data is intermittent (many zero-
 | Prophet | 0.555 | -6.3% |
 
 Store-total WAPE (100 items summed per day): LightGBM 0.082, Prophet 0.096, Moving avg 0.177.
+`run_backtest.py` reproduces LightGBM, moving average and blend within about 0.002 WAPE of the notebook numbers.
 
 ## Key findings
 - LightGBM beats Prophet by about 14% at item level and 15% at store-total level.
